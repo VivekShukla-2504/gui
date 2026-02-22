@@ -1,0 +1,12 @@
+import phonenumbers
+from test import number
+name_of_theif="harsh gupta"
+from phonenumbers import geocoder
+print(name_of_theif)
+ch_nmber=phonenumbers.parse(number,"CH")
+print("the name of country")
+print(geocoder.description_for_number(ch_nmber,"en"))
+from phonenumbers import carrier
+service_nmber=phonenumbers.parse(number,"RO")
+print("the name of service provider")
+print(carrier.name_for_number(service_nmber,"en"))

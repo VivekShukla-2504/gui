@@ -1,0 +1,45 @@
+<!-- home.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Content Writing Website</title>
+</head>
+<body>
+    <h1>Welcome to our website!</h1>
+</body>
+</html>
+
+<!-- about.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us</title>
+</head>
+<body>
+    <h1>About Us</h1>
+    <p>We are a team of professional content writers dedicated to providing high-quality writing services.</p>
+</body>
+</html>
+
+<!-- contact.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+</head>
+<body>
+    <h1>Contact Us</h1>
+    <form method="POST" action="{{ url_for('contact') }}">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message"></textarea><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
