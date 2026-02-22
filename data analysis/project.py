@@ -1,6 +1,6 @@
 import numpy as np
 import pandas as pd
-import sklearn
+import sklearn 
 import ast
 import nltk
 movies=pd.read_csv('D:\gui\data analysis\movies.csv')
